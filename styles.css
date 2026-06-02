@@ -334,6 +334,11 @@ nav a:hover {
   stroke-width: 3;
 }
 
+.school-mark i {
+  color: var(--granate-dark);
+  font-size: 3.2rem;
+}
+
 .ai-mark {
   justify-self: end;
   width: 88px;
@@ -487,6 +492,11 @@ nav a:hover {
   fill: var(--accent);
 }
 
+.level-icon i {
+  color: var(--accent);
+  font-size: 1.9rem;
+}
+
 .level-icon path,
 .level-icon rect {
   fill: var(--accent);
@@ -578,13 +588,16 @@ nav a:hover {
 }
 
 .mini-art {
+  display: grid;
+  place-items: center;
   width: 84px;
+  height: 72px;
   max-width: 100%;
-  fill: color-mix(in srgb, var(--accent), white 25%);
-  stroke: var(--accent);
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  color: color-mix(in srgb, var(--accent), white 12%);
+}
+
+.mini-art i {
+  font-size: 2.6rem;
 }
 
 .pros-cons h3 + ul {
